@@ -4,7 +4,7 @@ Any computer software can be described by a finite set of rules. In MDM area the
 
 In any such set of rules there exists a true sentence (for business, it means the existence of a certain business scenario) that can not be described using the given rules.
 
-In Mathematics it is known as famous Gödel's Incompletenss Theorem.
+In Mathematics it is known as famous Gödel's Incompleteness Theorem.
 
 In other words any computer system sooner or later fails due to bug or not supported business scenario.
 
