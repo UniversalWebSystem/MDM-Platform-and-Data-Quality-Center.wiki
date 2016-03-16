@@ -6,7 +6,7 @@ Universal Web System principles:
 * Simplicity 
 * Security
 * User Cooperation
-* possibility for End User become a Developer itself to create own Web Systems which he can place to Shared Library.
+* possibility for End User to become a Developer itself to create own Web Systems which he can place to Shared Library.
 
 As it is known, logic of any system can be defined by a finite set of rules. End User can create own rules (such rules are also called Business Rules).
 
