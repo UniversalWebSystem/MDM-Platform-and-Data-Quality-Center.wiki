@@ -1,1 +1,0 @@
-![](http://164.138.28.54/apex/wwv_flow_file_mgr.get_file?p_security_group_id=4354218025075191&p_fname=MDM%20by%20DBSWH.png)
