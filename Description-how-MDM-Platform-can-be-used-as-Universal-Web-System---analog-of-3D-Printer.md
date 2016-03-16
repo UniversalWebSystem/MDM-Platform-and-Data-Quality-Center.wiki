@@ -12,7 +12,7 @@ Business companies buy sometimes lots of software systems. As a result there hap
 
 The idea of Universal Web System helps to solve such situations.
 
-If the failure occurs, or in some cases, there appears new business scenario that is not supported by the given software, company personnel is able to fix the problem themselves - just add the missing rule ie business scenario to the system.
+If the failure occurs, or in some cases, there appears new business scenario that is not supported by the given software, company personnel is able to fix the problem themselves - just add the missing business rule ie business scenario to the system.
 
 
 ![](http://164.138.28.54/apex/wwv_flow_file_mgr.get_file?p_security_group_id=4354218025075191&p_fname=MDM%20by%20DBSWH.png)
