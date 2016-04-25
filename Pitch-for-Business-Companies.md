@@ -1,1 +1,1 @@
-[Pitch with description of Project](https://docs.google.com/presentation/d/15bVFnG28MADmPrNKhp_VO8FtqYw4UQBcO5Xxam5131A/edit?usp=sharing)
+[Pitch with the description of Project](https://docs.google.com/presentation/d/15bVFnG28MADmPrNKhp_VO8FtqYw4UQBcO5Xxam5131A/edit?usp=sharing)
